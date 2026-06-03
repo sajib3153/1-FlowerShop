@@ -1,0 +1,176 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(245, 151, 248);
+}
+.text{
+    padding: 50px;
+}
+
+.redflo
+{
+    padding-right: 50px; 
+
+}
+h1{
+    font-size: 50px;
+}
+
+.shop-now{
+    background-color: rgb(241, 31, 94);
+    color: white;
+    margin-top: 20px;
+    padding: 9px 15px 9px 30px ;
+    border-radius: 5px;
+    box-shadow: rgb(245, 115, 245) 10px 5px 10px;
+}
+
+
+ .ourph h1, .ourphp{
+    text-align: center;
+}
+
+.ourph{
+    margin-top: 90px;
+    text-align: center;
+}
+
+.img2p-1{
+    background-color: rgb(215, 131, 231);
+    border-top-right-radius: 250px;
+    border-top-left-radius: 250px;
+    padding: 40px;
+    margin-top: 40px;
+    height: 500px;
+    width: 370px;
+}
+
+.maindiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.golf-h{
+    text-align: center;
+}
+
+.parent{
+    background-color: rgb(220, 241, 219);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px;
+    text-align: center;
+}
+
+.section4{
+    background-color: rgb(197, 252, 240);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 30px 50px 30px 50px;
+    }
+
+.hotd{
+    margin: 50px;
+    text-align: center;
+}
+   
+.hp{
+    text-align: center;
+    margin-top: 30px;
+}
+
+.pik4{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 15px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+
+
+
+
+
+
+.newsletter-container {
+    width: 100%;
+    min-height: 300px;
+    background-image: url('https://static.vecteezy.com/system/resources/thumbnails/050/507/660/small_2x/single-four-leaf-clover-in-grass-photo.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    margin: 5px 30px 5px 30px;
+}
+
+
+.newsletter-content {
+    text-align: center;
+    max-width: 600px;
+    width: 90%;
+}
+
+.newsletter-content h2 {
+    font-size: 32px;
+    color: #100f0f;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.newsletter-content p {
+    color: #100f0f;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.subscribe-form {
+    display: flex;
+    gap: 0;
+    justify-content: center;
+}
+
+.subscribe-form input {
+    width: 400px;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+.subscribe-form button {
+    padding: 15px 30px;
+    background-color: #e65c7b; 
+    color: white;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: #d14a68; 
+}
+
+
+.footer{
+    background-color: black;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 50px;
+}
